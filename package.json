@@ -1,0 +1,13 @@
+{
+  "name": "cos-demo",
+  "version": "1.0.0",
+  "description": "An interactive, simulated air cargo terminal control room.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node build.mjs && node server.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": { "node": ">=22" }
+}

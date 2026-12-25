@@ -1,0 +1,28 @@
+@layer tokens, base, components;
+@layer tokens {
+  :root {
+    color-scheme:dark;
+    --bg:#0b1018;
+    --surface:#141c28;
+    --inset:#0e1520;
+    --hover:#1f2c3d;
+    --line:#273444;
+    --strong-line:#344359;
+    --white:#f1f5fb;
+    --secondary:#afbccd;
+    --muted:#92a3b9;
+    --orange:#ff9146;
+    --cta:#ff8737;
+    --mint:#49d9b1;
+    --sky:#5bbcff;
+    --violet:#af9aff;
+    --red:#ff7979;
+    --radius:13px;
+    --pad:clamp(16px,1.4vw,25px);
+    --gap:clamp(14px,1.3vw,22px);
+    --side:clamp(19rem,24vw,25rem);
+    --width: min(100% - 5vw, 1776px);
+    --sans:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Segoe UI','Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+    --num:'Inter','Segoe UI',Arial,sans-serif;
+  }
+}
